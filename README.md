@@ -1,30 +1,14 @@
 # MCP server for B2B intelligence.
 
+> **Pre-launch — installable MCP servers go live 2026-05-24.** The npm packages `@elevlist/m1-mcp-server`, `@elevlist/m2-mcp-server`, and `@elevlist/m3-mcp-server` publish to npm at the D-9 staging gate (2026-05-24); install snippets and per-runtime configuration recipes land in this README at the same time. GA = 2026-06-02.
+
 MCP server for B2B intelligence. URL resolution, page discovery, structured fact extraction over one intelligence spine. Works in Claude Desktop, Cursor, Windsurf, or any MCP-capable runtime. Agent-callable. Pay per call. No seats.
 
-ElevList ships three independent stdio MCP servers — `m1-mcp-server` (URL resolution), `m2-mcp-server` (page discovery), and `m3-mcp-server` (structured fact extraction) — each installable via `npx` and configurable in any MCP-capable runtime.
+ElevList ships three independent stdio MCP servers — `m1-mcp-server` (URL resolution), `m2-mcp-server` (page discovery), and `m3-mcp-server` (structured fact extraction) — designed to drop into any MCP-capable runtime with a single command at GA.
 
 ## Install
 
-> **Note**: replace `<version>` with the GA tag once `@elevlist/m{1,2,3}-mcp-server` are published to npm. Tracking issue: pre-launch publish gate (D-9 = 2026-05-24).
-
-### M1 — URL resolution
-
-```bash
-npx -y @elevlist/m1-mcp-server@<version>
-```
-
-### M2 — page discovery
-
-```bash
-npx -y @elevlist/m2-mcp-server@<version>
-```
-
-### M3 — structured fact extraction
-
-```bash
-npx -y @elevlist/m3-mcp-server@<version>
-```
+> **Coming 2026-05-24 (D-9 staging gate).** Install snippets are held back until the npm packages publish. See the [pre-launch banner](#mcp-server-for-b2b-intelligence) above.
 
 ## Tools
 
@@ -48,34 +32,7 @@ npx -y @elevlist/m3-mcp-server@<version>
 
 ## Configure in your runtime
 
-Each server speaks stdio and is registered like any other MCP server.
-
-### Claude Desktop
-
-Add to `claude_desktop_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "elevlist-m1": {
-      "command": "npx",
-      "args": ["-y", "@elevlist/m1-mcp-server@<version>"]
-    },
-    "elevlist-m2": {
-      "command": "npx",
-      "args": ["-y", "@elevlist/m2-mcp-server@<version>"]
-    },
-    "elevlist-m3": {
-      "command": "npx",
-      "args": ["-y", "@elevlist/m3-mcp-server@<version>"]
-    }
-  }
-}
-```
-
-### Cursor / Windsurf / other MCP-capable runtimes
-
-Use the runtime's MCP server configuration. The command is `npx`, arguments are `-y @elevlist/m{1,2,3}-mcp-server@<version>`.
+> **Coming 2026-05-24 (D-9 staging gate).** Per-runtime configuration recipes for Claude Desktop, Cursor, Windsurf, and other MCP-capable runtimes ship alongside the install snippets at D-9.
 
 ## Pay per call. No seats.
 
